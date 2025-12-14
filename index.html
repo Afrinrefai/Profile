@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MentAura – Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root {
+      --accent-blue: #4a90e2;
+      --accent-blue-hover: #357abd;
+      --text-primary: #1f2937;
+      --text-secondary: #6b7280;
+      --text-white: #ffffff;
+      --border-light: #e5e7eb;
+      --primary-cream: #f9fafb;
+      --secondary-cream: #f3f4f6;
+
+      --radius-md: 10px;
+      --radius-xl: 20px;
+
+      --shadow-subtle: 0 4px 20px rgba(0,0,0,0.06);
+      --shadow-medium: 0 10px 30px rgba(0,0,0,0.1);
+
+      --font-family: "Inter", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-family);
+    }
+
+    body {
+      background: linear-gradient(180deg, var(--primary-cream), var(--secondary-cream));
+      color: var(--text-primary);
+    }
+
+    /* Container */
+    .profile-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 5%;
+    }
+
+    /* Header */
+    .profile-header {
+      background: var(--text-white);
+      border-radius: var(--radius-xl);
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      box-shadow: var(--shadow-subtle);
+      margin-bottom: 40px;
+      border: 1px solid var(--border-light);
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: var(--accent-blue);
+      color: white;
+      font-size: 36px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-header-info h1 {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    .profile-header-info p {
+      color: var(--text-secondary);
+    }
+
+    .edit-btn {
+      margin-left: auto;
+      background: var(--accent-blue);
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* Grid */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    /* Card */
+    .card {
+      background: var(--text-white);
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      box-shadow: var(--shadow-subtle);
+      border: 1px solid var(--border-light);
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+
+    /* Info */
+    .info-group {
+      margin-bottom: 16px;
+    }
+
+    .label {
+      font-size: 12px;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .value {
+      font-size: 16px;
+    }
+
+    /* Tags */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      background: rgba(74,144,226,0.1);
+      color: var(--accent-blue);
+    }
+
+    .interest {
+      background: rgba(16,185,129,0.1);
+      color: #059669;
+    }
+
+    /* Empty */
+    .empty {
+      text-align: center;
+      color: var(--text-secondary);
+      padding: 30px 0;
+    }
+
+    /* Logout */
+    .logout-btn {
+      width: 100%;
+      padding: 14px;
+      background: #ef4444;
+      color: white;
+      border: none;
+      border-radius: var(--radius-md);
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .profile-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .edit-btn {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="profile-container">
+
+    <!-- Header -->
+    <div class="profile-header">
+      <div class="avatar">A</div>
+      <div class="profile-header-info">
+        <h1>Afrin</h1>
+        <p>Member since 2025</p>
+      </div>
+      <button class="edit-btn">Edit Profile</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="profile-grid">
+
+      <!-- Left -->
+      <div>
+        <div class="card">
+          <h2>Basic Information</h2>
+          <div class="info-group">
+            <div class="label">Name</div>
+            <div class="value">Afrin</div>
+          </div>
+          <div class="info-group">
+            <div class="label">Bio</div>
+            <div class="value">Aspiring UI/UX designer passionate about clean interfaces.</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>My Skills</h2>
+          <div class="tags">
+            <span class="tag">UI Design</span>
+            <span class="tag">Figma</span>
+            <span class="tag">HTML</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Learning Interests</h2>
+          <div class="tags">
+            <span class="tag interest">UX Research</span>
+            <span class="tag interest">Design Systems</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div>
+        <div class="card">
+          <h2>Teaching Sessions</h2>
+          <div class="empty">No upcoming teaching sessions</div>
+        </div>
+
+        <div class="card">
+          <h2>Learning Sessions</h2>
+          <div class="empty">No upcoming learning sessions</div>
+        </div>
+
+        <div class="card">
+          <button class="logout-btn">Logout</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
